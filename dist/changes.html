@@ -40,7 +40,7 @@
       <nav class="patch-versions" aria-label="Версии">
         <h2>Версии</h2>
         <ol>
-<li><a href="#release-0-2-0"><span>Ночная вылазка</span><small>0.2.0</small></a></li>
+<li><a href="#release-0-2-0"><span>Ночная погоня</span><small>0.2.0</small></a></li>
 <li><a href="#preview-10"><span>Котельная, Егерь и центр города</span><small>Preview 10</small></a></li>
 <li><a href="#after-preview-8"><span>Атаки, разлом и дух</span><small>Preview 9</small></a></li>
 <li><a href="#preview-8"><span>Двойной натиск</span><small>Preview 8</small></a></li>
@@ -57,65 +57,341 @@
 
       <div class="patch-entries">
         <article class="patch-notes" id="release-0-2-0" aria-labelledby="release-0-2-0-title">
-<header class="patch-version"><div class="patch-version-heading"><p class="patch-version-number">0.2.0</p><h2 id="release-0-2-0-title" tabindex="-1">Ночная вылазка</h2><time datetime="2026-12-07">7 декабря 2026</time></div><nav class="patch-chapter-nav" aria-label="Разделы патча"><a href="#release-0-2-0-gameplay">Погоня</a> <a href="#release-0-2-0-combat">Бой и награды</a> <a href="#release-0-2-0-party">Кооператив</a></nav></header>
+<header class="patch-version"><div class="patch-version-heading"><p class="patch-version-number">0.2.0</p><h2 id="release-0-2-0-title" tabindex="-1">Ночная погоня</h2><time datetime="2026-12-07">7 декабря 2026</time></div><nav class="patch-chapter-nav" aria-label="Разделы патча"><a href="#release-0-2-0-gameplay">Погоня</a> <a href="#release-0-2-0-combat">Бой и награды</a> <a href="#release-0-2-0-sprites">Охотники</a> <a href="#release-0-2-0-party">Кооператив</a></nav></header>
 <section class="patch-group patch-gameplay" id="release-0-2-0-gameplay">
-<h3>Ночная погоня</h3>
+<h3>Погоня и ночное освещение</h3>
+<section class="patch-entity" id="release-0-2-0-east-exit" data-entity="east-exit" aria-labelledby="release-0-2-0-east-exit-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/run-cue.png" width="85" height="27" loading="lazy" decoding="async" alt="Выход из лагеря"></picture><h4 id="release-0-2-0-east-exit-title">Выход из лагеря</h4></header>
+<div class="patch-entity-body">
 <ul>
-<li>В начале погони надпись «БЕГИ!» появляется вместе с подсветкой восточного выхода из лагеря. Тропу между деревьями легче заметить, пока преследователи приближаются.</li>
-<li>В депо во время атаки лучше видны стены и проходы вдали от светоча.</li>
+<li>Когда появляется <strong>«БЕГИ!»</strong>, одновременно загорается восточный выход. Свет очерчивает разрыв между деревьями справа от охотников.</li>
+<li>Подсказка гаснет вместе с надписью примерно через <strong>3,45 с</strong>. После этого путь всё ещё можно различить по силуэтам деревьев.</li>
 </ul>
-<figure class="patch-clip"><figcaption>Начало погони. Справа от охотника открывается освещённый проход в лес.</figcaption><picture><img src="assets/history/night-sortie-chase.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Над тёмным лагерем горит надпись «БЕГИ!». Холодный свет очерчивает выход справа."></picture></figure>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>Восточная тропа в момент начала погони.</figcaption><picture><img src="assets/history/night-sortie-chase.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Справа между деревьями виден освещённый выход, над отрядом появляется «БЕГИ!»."></picture></figure>
+</div>
+</div></section>
+<section class="patch-entity" id="release-0-2-0-beacon" data-entity="beacon" aria-labelledby="release-0-2-0-beacon-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/beacon.png" width="49" height="88" loading="lazy" decoding="async" alt="Светоч и освещение депо"></picture><h4 id="release-0-2-0-beacon-title">Светоч и освещение депо</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>Во время обороны ослаблено затемнение по краям депо. Вдали от светоча виднее стены, проходы и подходящая нечисть.</li>
+<li>У основания светоча убрана бирюзовая полоска, которая дублировала прогресс командного уровня. По силе пламени по-прежнему видно, сколько здоровья у самого светоча.</li>
+</ul>
+</div></section>
 </section>
 <section class="patch-group" id="release-0-2-0-combat">
 <h3>Бой и награды</h3>
+<section class="patch-entity" id="release-0-2-0-gold" data-entity="gold" aria-labelledby="release-0-2-0-gold-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/gold.png" width="24" height="25" loading="lazy" decoding="async" alt="Золото за выход"></picture><h4 id="release-0-2-0-gold-title">Золото за выход</h4></header>
+<div class="patch-entity-body">
 <ul>
-<li>Золото за победу в депо и котельной зачисляется после выхода через портал. Пока отряд идёт к выходу, на экране видна сумма будущей награды.</li>
-<li>Замедление и горение действуют на врагов уже в тот момент, когда группа входит на арену.</li>
-<li><span class="patch-action" data-change="fixed">Исправлены</span> силуэты при атаках и применении способностей на ходу. У Священника, Оккультистки и Чумной сестры во время шага сохраняется поза с оружием в руках.</li>
+<li>В депо и котельной итоговая сумма теперь фиксируется при выходе через портал. По пути от наградного сундука на экране видна сумма, которую отряд вынесет.</li>
+<li>Золото, подобранное после открытия наградного сундука, входит в выплату. Учитывается даже добыча союзника в момент, когда другой охотник выходит.</li>
+<li>С золотым сундуком отряд выносит из депо <strong>500 + 100 = 600 золота</strong>, из котельной — <strong>750 + 100 = 850</strong>.</li>
 </ul>
+</div></section>
+<section class="patch-entity" id="release-0-2-0-reinforcements" data-entity="reinforcements" aria-labelledby="release-0-2-0-reinforcements-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/actor-zombie.png" width="27" height="42" loading="lazy" decoding="async" alt="Подкрепления у края арены"></picture><h4 id="release-0-2-0-reinforcements-title">Подкрепления у края арены</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>Пока враги группой выходят на карту, на них уже действуют горение, замедление светоча и печати. Раньше часть эффектов начинала работать только после того, как группа доходила до точки входа.</li>
+<li>«Печать оков» может остановить врага ещё на подходе. Когда оковы спадают, он продолжает движение с того места, где остановился.</li>
+</ul>
+</div></section>
+</section>
+<section class="patch-group patch-entity-section" id="release-0-2-0-sprites">
+<h3>Охотники в движении</h3>
+<section class="patch-entity" id="release-0-2-0-priest" data-entity="priest" aria-labelledby="release-0-2-0-priest-title"><header class="patch-entity-header"><picture class="patch-entity-portrait patch-entity-sprite"><source media="(prefers-reduced-motion: reduce)" srcset="assets/history/journal/release-priest.webp"><img src="assets/history/journal/release-priest.gif" width="176" height="144" loading="lazy" decoding="async" alt="Священник поднимает кадило на ходу."></picture><h4 id="release-0-2-0-priest-title">Священник</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>При «Освящении» на ходу рука с кадилом сохраняет положение в каждом кадре жеста. Во время обычной атаки шаг двигает подол и ступни.</li>
+</ul>
+</div></section>
+<section class="patch-entity" id="release-0-2-0-sister" data-entity="sister" aria-labelledby="release-0-2-0-sister-title"><header class="patch-entity-header"><picture class="patch-entity-portrait patch-entity-sprite"><source media="(prefers-reduced-motion: reduce)" srcset="assets/history/journal/release-sister.webp"><img src="assets/history/journal/release-sister.gif" width="176" height="144" loading="lazy" decoding="async" alt="Чумная сестра делает взмах костяной пилой на ходу."></picture><h4 id="release-0-2-0-sister-title">Чумная сестра</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>Во время удара костяной пилой шаг больше не подменяет нижнюю часть фигуры обычной позой ходьбы. Та же правка действует, когда сестра достаёт медицинский пистолет.</li>
+</ul>
+</div></section>
+<section class="patch-entity" id="release-0-2-0-mage" data-entity="mage" aria-labelledby="release-0-2-0-mage-title"><header class="patch-entity-header"><picture class="patch-entity-portrait patch-entity-sprite"><source media="(prefers-reduced-motion: reduce)" srcset="assets/history/journal/release-mage.webp"><img src="assets/history/journal/release-mage.gif" width="176" height="144" loading="lazy" decoding="async" alt="Оккультистка вскидывает посох на ходу."></picture><h4 id="release-0-2-0-mage-title">Оккультистка</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>При атаке на ходу посох остаётся в руке от замаха до выпуска снаряда. Движение ступней и края одежды следует за этой же позой.</li>
+</ul>
+</div></section>
+<section class="patch-entity" id="release-0-2-0-guard" data-entity="guard" aria-labelledby="release-0-2-0-guard-title"><header class="patch-entity-header"><picture class="patch-entity-portrait patch-entity-sprite"><source media="(prefers-reduced-motion: reduce)" srcset="assets/history/journal/release-guard.webp"><img src="assets/history/journal/release-guard.gif" width="176" height="144" loading="lazy" decoding="async" alt="Дозорный поднимает фонарь во время шага."></picture><h4 id="release-0-2-0-guard-title">Дозорный</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>Когда Дозорный на ходу поднимает фонарь для провокации, шаг сохраняет силуэт исходной позы. Это также исправляет вид взмаха палашом в движении.</li>
+</ul>
+</div></section>
 </section>
 <section class="patch-group" id="release-0-2-0-party">
-<h3>Совместная игра</h3>
+<h3>Управление и совместная игра</h3>
+<section class="patch-topic"><h4>Выбранный приём и автоатака</h4>
 <ul>
-<li>При смене устройства управления игрок сохраняет выбранный в лагере приём.</li>
-<li>В сетевой игре гости слышат звуки нарастающей угрозы. После возвращения в лагерь эти звуки прекращаются.</li>
-<li>После выхода из LAN восстанавливается настройка автоатаки для игры на одном компьютере.</li>
+<li>При смене устройства в лагере герой сохраняет выбранный приём. После переподключения геймпада его больше не приходится заново выбирать у алтаря.</li>
+<li>В LAN автоатака включается при входе. После выхода игра восстанавливает прежний выбор для игры на одном компьютере, в том числе ручную атаку.</li>
 </ul>
+</section>
+<section class="patch-topic"><h4>Звук угрозы</h4>
+<ul>
+<li>Гости LAN слышат смену звуков угрозы при поиске и обороне. Когда отряд возвращается в лагерь или выходит из сетевого режима, эти звуки прекращаются.</li>
+</ul>
+</section>
+<section class="patch-entity" id="release-0-2-0-signal-flare" data-entity="signal-flare" aria-labelledby="release-0-2-0-signal-flare-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/eye.png" width="39" height="50" loading="lazy" decoding="async" alt="Сигнальный выстрел в LAN"></picture><h4 id="release-0-2-0-signal-flare-title">Сигнальный выстрел в LAN</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>У гостей снаряд стрелка с красной линзой плавно проходит между полученными от хозяина позициями. Исправлен скачок при показе полёта.</li>
+</ul>
+</div></section>
 </section>
 </article>
 
 <article class="patch-notes" id="preview-10" aria-labelledby="preview-10-title">
-<header class="patch-version"><div class="patch-version-heading"><p class="patch-version-number">Preview 10</p><h2 id="preview-10-title" tabindex="-1">Котельная, Егерь и центр города</h2><time datetime="2026-11-28">28 ноября 2026</time></div><nav class="patch-chapter-nav" aria-label="Разделы патча"><a href="#preview-10-gameplay">Маршруты</a> <a href="#preview-10-hunters">Егерь</a> <a href="#preview-10-camp">Лагерь</a></nav></header>
+<header class="patch-version"><div class="patch-version-heading"><p class="patch-version-number">Preview 10</p><h2 id="preview-10-title" tabindex="-1">Котельная, Егерь и центр города</h2><time datetime="2026-11-28">28 ноября 2026</time></div><nav class="patch-chapter-nav" aria-label="Разделы патча"><a href="#preview-10-gameplay">Маршруты</a> <a href="#preview-10-hunters">Егерь</a> <a href="#preview-10-sprites">Мастерство</a> <a href="#preview-10-enemies">Нечисть</a> <a href="#preview-10-items">Предметы</a> <a href="#preview-10-camp">Лагерь и LAN</a></nav></header>
 <section class="patch-group patch-gameplay" id="preview-10-gameplay">
-<h3>Геймплей</h3>
+<h3>Маршруты и события</h3>
+<section class="patch-entity" id="preview-10-train" data-entity="train" aria-labelledby="preview-10-train-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/train.png" width="144" height="86" loading="lazy" decoding="async" alt="Поезд в Трамвайном депо"></picture><h4 id="preview-10-train-title">Поезд в Трамвайном депо</h4></header>
+<div class="patch-entity-body">
 <ul>
-<li>В депо поезд идёт по верхнему пути. За четыре секунды до прохода появляется предупреждение. Рычаг диспетчера позволяет вызвать поезд раньше.</li>
-<li>После первой успешной вылазки из депо отряду предстоит вернуться в тёмный лагерь и уйти от погони. Контрольные точки сохраняют пройденную часть пути.</li>
-<li>За 500 золота у Алтаря обетов можно открыть Городскую котельную после победы в депо. Пар перекрывает боковые проходы, а вовремя включённое реле открывает служебный тайник.</li>
-<li>Котельную охраняет Кочегар. В одиночной игре у него 3000 здоровья. Он атакует паром, бьёт по полу и перемещается между котлами в дыму. Когда давление растёт, перекройте клапан, чтобы уберечь светоч.</li>
+<li>Состав проходит по верхним рельсам на 2-й и 6-й минутах обороны. За <strong>4 с</strong> до прохода рельсы подсвечиваются и звучит сигнал.</li>
+<li>Столкновение отнимает у охотника <strong>28% максимального здоровья</strong> и сбивает его с пути. Обычная нечисть под колёсами погибает.</li>
 </ul>
-<figure class="patch-clip"><figcaption>Кочегар подаёт давление. Подсказка у клапана показывает, где его перекрыть.</figcaption><picture><img src="assets/history/preview-10-stoker-valve.webp" width="1280" height="720" loading="lazy" decoding="async" alt="В котельной Священник стоит у светоча. Рядом с Кочегаром видны клапан и подсказка взаимодействия."></picture></figure>
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/lever.png" width="16" height="29" loading="lazy" decoding="async" alt="Рычаг диспетчера"></picture><h5>Рычаг диспетчера</h5>
+<div class="patch-ability-notes">
 <ul>
-<li>После котельной у алтаря открывается покупка маршрута «Центр города» за 750 золота. Здесь отряд выдерживает волны и получает по 35 золота за каждую зачищенную волну.</li>
+<li>Один раз за вылазку можно вызвать ближайший состав раньше расписания. Удерживайте рычаг <strong>0,65 с</strong>. После сигнала остаются те же четыре секунды, чтобы сойти с рельсов.</li>
 </ul>
+</div></section>
+</div></section>
+<section class="patch-entity" id="preview-10-boilerhouse" data-entity="boilerhouse" aria-labelledby="preview-10-boilerhouse-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/steam.png" width="151" height="81" loading="lazy" decoding="async" alt="Городская котельная"></picture><h4 id="preview-10-boilerhouse-title">Городская котельная</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>После успешного выхода из депо маршрут открывается у Алтаря обетов за <strong>500 золота</strong>. За победу в котельной отряд получает <strong>750 золота</strong>.</li>
+<li>Две группы котлов делят арену на проходы. Каждый второй обычный зомби идёт к светочу.</li>
+<li>Каждые <strong>20 с</strong> пар прорывается то в левом, то в правом проходе. Трубы предупреждают за <strong>1,5 с</strong>. Выброс длится <strong>2 с</strong> и наносит каждому попавшему в него охотнику <strong>15 урона</strong> один раз. С появлением Кочегара выбросы прекращаются.</li>
+</ul>
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/relay.png" width="18" height="24" loading="lazy" decoding="async" alt="Служебное реле"></picture><h5>Служебное реле</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>На 4-й минуте обороны реле включается на <strong>10 с</strong>. Удерживайте его <strong>0,7 с</strong>, чтобы открыть решётку.</li>
+</ul>
+</div></section>
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/cache.png" width="35" height="28" loading="lazy" decoding="async" alt="Тайник за решёткой"></picture><h5>Тайник за решёткой</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>За дверью лежат лечение и <strong>12 душ</strong>. Забрать припасы можно один раз.</li>
+</ul>
+</div></section>
+</div></section>
+<section class="patch-entity" id="preview-10-city" data-entity="city" aria-labelledby="preview-10-city-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/portal.png" width="153" height="154" loading="lazy" decoding="async" alt="Центр города"></picture><h4 id="preview-10-city-title">Центр города</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>После победы в котельной на алтаре появляется маршрут за <strong>750 золота</strong>. Первые враги выходят через <strong>3 с</strong>.</li>
+<li>После зачистки у отряда есть <strong>12 с</strong> на передышку. В тайнике после нечётной волны лежит лечение, после чётной — артефакт.</li>
+<li>Каждая завершённая волна стоит <strong>35 золота</strong>. После каждой пятой портал открыт <strong>25 с</strong>. Для выплаты все живые охотники должны вместе удерживать взаимодействие у портала <strong>1,5 с</strong>.</li>
+<li>Если остаться, начнётся следующая волна. При поражении сохраняется рекорд волн, а накопленное за этот заход золото теряется.</li>
+</ul>
+<p class="patch-media-reference"><a class="text-link" href="#preview-10-city-bosses">Какие боссы выходят на городские улицы</a></p>
+</div></section>
 </section>
 <section class="patch-group" id="preview-10-hunters">
 <h3>Егерь</h3>
+<section class="patch-entity" id="preview-10-huntsman" data-entity="huntsman" aria-labelledby="preview-10-huntsman-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/huntsman.png" width="34" height="56" loading="lazy" decoding="async" alt="Егерь"></picture><h4 id="preview-10-huntsman-title">Егерь</h4></header>
+<div class="patch-entity-body">
 <ul>
-<li>В лагере появился пятый охотник. Егерь стоит 750 золота, начинает со 100 здоровья и двустволкой. Урон дроби падает с расстоянием.</li>
-<li>У Егеря есть отдельные движения для ходьбы, стрельбы и перезарядки. На панели героя видно, сколько патронов осталось в стволах.</li>
-<li>Приём «Магические патроны» даёт два пробивных выстрела. Егерь сам стреляет, когда враг входит в прицельный конус.</li>
-<li>Альтернативный приём «Стяжка» позволяет бросить гранату, которая собирает обычных противников у места падения.</li>
+<li><span class="patch-action" data-change="added">Новый</span> охотник. На Алтаре обетов его можно открыть за <strong>750 золота</strong>. Начинает со <strong>100 здоровья</strong>.</li>
+<li>У Егеря отдельные позы для ходьбы, стрельбы, перезарядки и броска. На панели показаны обычные и магические патроны и время до следующего патрона.</li>
 </ul>
-<figure class="patch-clip"><figcaption>Егерь в палатке выбора героя. В карточке показаны его оружие и приём.</figcaption><picture><img src="assets/history/preview-10-huntsman.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Открыта карточка Егеря с двустволкой. Под портретом виден ряд из пяти охотников."></picture></figure>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>Досье Егеря в палатке охотников.</figcaption><picture><img src="assets/history/preview-10-huntsman.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Карточка Егеря с двустволкой и приёмом над рядом из пяти охотников."></picture></figure>
+</div>
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/shotgun.png" width="39" height="57" loading="lazy" decoding="async" alt="Двустволка"></picture><h5>Двустволка</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>Два ствола. Базовый интервал между выстрелами — <strong>0,46 с</strong>, дальность — <strong>145 пикс</strong>.</li>
+<li>Дробь задевает две ближайшие цели в конусе. Урон по каждой падает с <strong>44</strong> вблизи до <strong>22</strong> у края дальности. Второе и четвёртое улучшения дальности добавляют по одной цели.</li>
+<li>Один патрон заряжается за <strong>1,25 с</strong>. Вручную можно выстрелить сразу после его зарядки. Автоатака ждёт, пока будут заряжены оба ствола.</li>
+</ul>
+</div></section>
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/magic-shells.png" width="21" height="21" loading="lazy" decoding="async" alt="Магические патроны"></picture><h5>Магические патроны</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>Приём заряжает два магических патрона. Когда в прицеле появляется цель, Егерь стреляет сам, даже при отключённой автоатаке.</li>
+<li>Фиолетовая дробь проходит сквозь врагов в конусе на дистанции до <strong>220 пикс</strong>. Укрытие останавливает выстрел. Обычные патроны продолжают заряжаться.</li>
+</ul>
+</div></section>
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/alternate-4.png" width="21" height="21" loading="lazy" decoding="async" alt="Стяжка"></picture><h5>Стяжка</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>Отметьте место броска мышью или правым стиком. Граната срабатывает после приземления и стягивает обычную нечисть в радиусе <strong>90 пикс</strong>. Стены преграждают путь к центру.</li>
+</ul>
+</div></section>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>Место падения «Стяжки» отмечено фиолетовым кругом.</figcaption><picture><img src="assets/history/preview-10-pull.webp" width="552" height="342" loading="lazy" decoding="async" alt="Егерь у светоча. Перед ним граната и круг притяжения рядом с противником."></picture></figure>
+</div>
+</div></section>
+</section>
+<section class="patch-group patch-entity-section" id="preview-10-sprites">
+<h3>Охотники и мастерство</h3>
+<section class="patch-topic"><h4>Выбор приёма</h4>
+<ul>
+<li>Каждый охотник открывает свой второй приём за <strong>8 отметок мастерства</strong>. Отметки можно заработать и поддержкой отряда, в том числе ремонтом светоча.</li>
+<li>Основной или освоенный приём выбирают на Алтаре обетов перед выходом. В Центре города души также открывают отдельные улучшения оружия и приёма на текущую вылазку.</li>
+</ul>
+</section>
+<section class="patch-entity" id="preview-10-priest" data-entity="priest" aria-labelledby="preview-10-priest-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/hero-0.png" width="37" height="54" loading="lazy" decoding="async" alt="Священник"></picture><h4 id="preview-10-priest-title">Священник</h4></header>
+<div class="patch-entity-body">
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/alternate-0.png" width="21" height="21" loading="lazy" decoding="async" alt="Освящённый круг"></picture><h5>Освящённый круг</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>Круг остаётся у ног Священника на <strong>4 с</strong>. Враги в радиусе <strong>85 пикс</strong> получают <strong>4 урона каждые 0,5 с</strong>.</li>
+</ul>
+</div></section>
+</div></section>
+<section class="patch-entity" id="preview-10-sister" data-entity="sister" aria-labelledby="preview-10-sister-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/hero-1.png" width="38" height="56" loading="lazy" decoding="async" alt="Чумная сестра"></picture><h4 id="preview-10-sister-title">Чумная сестра</h4></header>
+<div class="patch-entity-body">
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/alternate-1.png" width="21" height="21" loading="lazy" decoding="async" alt="Экстренная перевязка"></picture><h5>Экстренная перевязка</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>В пределах <strong>125 пикс</strong> сестра выбирает живого союзника, потерявшего наибольшую долю здоровья, и восстанавливает ему до <strong>40% максимального здоровья</strong>. Без раненого союзника приём остаётся готов.</li>
+</ul>
+</div></section>
+</div></section>
+<section class="patch-entity" id="preview-10-mage" data-entity="mage" aria-labelledby="preview-10-mage-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/hero-2.png" width="41" height="60" loading="lazy" decoding="async" alt="Оккультистка"></picture><h4 id="preview-10-mage-title">Оккультистка</h4></header>
+<div class="patch-entity-body">
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/alternate-2.png" width="21" height="21" loading="lazy" decoding="async" alt="Печать оков"></picture><h5>Печать оков</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>Печать радиусом <strong>65 пикс</strong> на <strong>2 с</strong> останавливает обычных врагов. Охотники могут пройти через неё.</li>
+</ul>
+</div></section>
+</div></section>
+<section class="patch-entity" id="preview-10-guard" data-entity="guard" aria-labelledby="preview-10-guard-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/hero-3.png" width="37" height="55" loading="lazy" decoding="async" alt="Дозорный"></picture><h4 id="preview-10-guard-title">Дозорный</h4></header>
+<div class="patch-entity-body">
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/alternate-3.png" width="21" height="21" loading="lazy" decoding="async" alt="Заслон"></picture><h5>Заслон</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>Защитный круг радиусом <strong>90 пикс</strong> стоит <strong>3 с</strong>. Охотники и светоч внутри получают на <strong>40%</strong> меньше контактного урона.</li>
+</ul>
+</div></section>
+</div></section>
+</section>
+<section class="patch-group patch-entity-section" id="preview-10-enemies">
+<h3>Нечисть и боссы</h3>
+<section class="patch-entity" id="preview-10-stoker" data-entity="stoker" aria-labelledby="preview-10-stoker-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/stoker.png" width="136" height="136" loading="lazy" decoding="async" alt="Кочегар"></picture><h4 id="preview-10-stoker-title">Кочегар</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li><span class="patch-action" data-change="added">Новый</span> босс Городской котельной. В одиночной игре — <strong>3000 здоровья</strong>. Вдвоём — <strong>5400</strong>, втроём — <strong>7800</strong>, вчетвером — <strong>10 200</strong>. Городская версия Кочегара выходит на <strong>40-й волне</strong> Центра города.</li>
+<li>Перед струёй пара Кочегар целится <strong>1,5 с</strong>. Успейте уйти в сторону или за укрытие. Попадание наносит охотнику <strong>20 урона</strong>.</li>
+<li>Вблизи Кочегар заносит оружие на <strong>0,66 с</strong>, затем бьёт по полу в секторе перед собой на <strong>12 урона</strong>. Направление удара видно во время замаха.</li>
+</ul>
+<section class="patch-ability"><picture class="patch-ability-illustration"><img src="assets/history/journal/valve.png" width="27" height="32" loading="lazy" decoding="async" alt="Клапан давления"></picture><h5>Клапан давления</h5>
+<div class="patch-ability-notes">
+<ul>
+<li>Кочегар скрывается в дыму и за <strong>1,2 с</strong> перебирается к другим котлам. Когда он появляется, у отряда есть <strong>5 с</strong>, чтобы перекрыть клапан.</li>
+<li>Любой охотник может удерживать клапан <strong>0,7 с</strong>. Кочегар отшатывается на <strong>1 с</strong>. При пропуске светоч получает <strong>100 урона</strong>.</li>
+<li>Когда здоровье босса падает ниже половины, пауза между циклами давления сокращается с <strong>10 до 6 с</strong>.</li>
+</ul>
+</div></section>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>Клапан рядом с Кочегаром. Над ним видны кнопка взаимодействия и оставшееся время.</figcaption><picture><img src="assets/history/preview-10-stoker-valve.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Священник у клапана в котельной, Кочегар стоит между котлами."></picture></figure>
+</div>
+</div></section>
+<section class="patch-entity" id="preview-10-signal-eye" data-entity="signal-eye" aria-labelledby="preview-10-signal-eye-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/eye.png" width="39" height="50" loading="lazy" decoding="async" alt="Стрелок с красной линзой"></picture><h4 id="preview-10-signal-eye-title">Стрелок с красной линзой</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li><span class="patch-action" data-change="added">Новый</span> противник в депо. <strong>48 здоровья</strong>, скорость <strong>46 пикс/с</strong>, за победу — <strong>4 души</strong>.</li>
+<li>На ходу у стрелка движутся лапы и поворачивается глаз. Перед выстрелом он замирает, линза загорается и слышен сигнал.</li>
+<li>Держится на расстоянии и отступает, когда охотник подходит слишком близко. Перед выстрелом останавливается на <strong>0,75 с</strong> и фиксирует направление.</li>
+<li>Сигнальный снаряд летит со скоростью <strong>228 пикс/с</strong> и наносит <strong>12 урона</strong>. От выстрела можно уйти вбок или спрятаться за укрытием.</li>
+</ul>
+</div></section>
+<section class="patch-entity" id="preview-10-dark-spirit" data-entity="dark-spirit" aria-labelledby="preview-10-dark-spirit-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/actor-ghost.png" width="28" height="42" loading="lazy" decoding="async" alt="Дух в депо"></picture><h4 id="preview-10-dark-spirit-title">Дух в депо</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>В темноте дух подстерегает охотника на месте. Захват начинается при касании. Дух тянет пленника от светоча.</li>
+<li>У затаившегося духа <strong>45 здоровья</strong>. Союзник может рассеять его атакой, в том числе когда дух уже схватил товарища.</li>
+</ul>
+</div></section>
+<section class="patch-entity" id="preview-10-devourer" data-entity="devourer" aria-labelledby="preview-10-devourer-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/actor-boss.png" width="131" height="135" loading="lazy" decoding="async" alt="Пожиратель Света"></picture><h4 id="preview-10-devourer-title">Пожиратель Света</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>Чтобы прервать разлом в одиночной игре, теперь нужно нанести <strong><span class="patch-delta">170 <span class="patch-delta-arrow">→</span> 200</span> урона</strong> за время подготовки. Для отряда порог растёт вместе со здоровьем босса.</li>
+<li>В Центре города Пожиратель выходит на <strong>30-й волне</strong>. На <strong>50-й</strong> приходят двое. Они открывают разломы по очереди.</li>
+</ul>
+</div></section>
+<section class="patch-topic"><h4>Боссы Центра города</h4>
+<ul>
+<li>Каждая десятая волна выводит на улицы босса. После пяти таких встреч порядок повторяется.</li>
+</ul>
+</section>
+<section class="patch-entity" id="preview-10-city-bosses" data-entity="city-bosses" aria-labelledby="preview-10-city-bosses-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/actor-rat.png" width="25" height="19" loading="lazy" decoding="async" alt="Крысиный король"></picture><h4 id="preview-10-city-bosses-title">Крысиный король</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li><strong>10-я волна.</strong> В одиночной игре — <strong>480 здоровья</strong>. Король нацеливается на охотника и делает рывок. Столкновение снимает <strong>20 здоровья</strong>.</li>
+</ul>
+</div></section>
+<section class="patch-entity" id="preview-10-city-brute" data-entity="city-brute" aria-labelledby="preview-10-city-brute-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/actor-zombie.png" width="27" height="42" loading="lazy" decoding="async" alt="Громада"></picture><h4 id="preview-10-city-brute-title">Громада</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li><strong>20-я волна.</strong> В одиночной игре — <strong>800 здоровья</strong>. Громада замахивается и бьёт перед собой. Удар наносит <strong>24 урона</strong> охотнику или <strong>45</strong> светочу.</li>
+</ul>
+</div></section>
+<p class="patch-media-reference"><a class="text-link" href="#preview-10-devourer">30-я и 50-я волны — Пожиратель Света</a></p>
+<p class="patch-media-reference"><a class="text-link" href="#preview-10-stoker">40-я волна — Кочегар</a></p>
+</section>
+<section class="patch-group" id="preview-10-items">
+<h3>Находки в Центре города</h3>
+<section class="patch-topic"><h4>Выбор артефакта</h4>
+<ul>
+<li>Собранное в городе золото открывает выбор из трёх артефактов. Можно взять один или оставить уже надетый.</li>
+</ul>
+</section>
+<ul class="patch-item-list">
+<li class="patch-item-change"><div class="patch-item-heading"><picture class="patch-item-image"><img src="assets/history/journal/city_spurs.png" width="11" height="12" loading="lazy" decoding="async" alt="Кованые шпоры"></picture><div class="patch-item-label"><h4>Кованые шпоры</h4><p class="patch-change-kind" data-change="added">Новый артефакт</p></div></div><ul>
+<li>Увеличивают скорость бега на <strong>12%</strong>.</li>
+</ul></li>
+<li class="patch-item-change"><div class="patch-item-heading"><picture class="patch-item-image"><img src="assets/history/journal/city_pendulum.png" width="7" height="13" loading="lazy" decoding="async" alt="Маятник"></picture><div class="patch-item-label"><h4>Маятник</h4><p class="patch-change-kind" data-change="added">Новый артефакт</p></div></div><ul>
+<li>Сокращает перезарядку активного приёма на <strong>10%</strong>.</li>
+</ul></li>
+<li class="patch-item-change"><div class="patch-item-heading"><picture class="patch-item-image"><img src="assets/history/journal/city_pouch.png" width="9" height="12" loading="lazy" decoding="async" alt="Подсумок душ"></picture><div class="patch-item-label"><h4>Подсумок душ</h4><p class="patch-change-kind" data-change="added">Новый артефакт</p></div></div><ul>
+<li>Увеличивает радиус сбора душ на <strong>20%</strong>.</li>
+</ul></li>
+</ul>
 </section>
 <section class="patch-group" id="preview-10-camp">
-<h3>Лагерь и кооператив</h3>
+<h3>Лагерь, погоня и кооператив</h3>
+<section class="patch-topic"><h4>Алтарь обетов</h4>
 <ul>
-<li>У Алтаря обетов можно посмотреть регионы, мастерство охотников и итоги последней вылазки.</li>
-<li>На экране LAN появился список обнаруженных отрядов. Полный отряд виден в списке, подключение доступно при свободном месте.</li>
-<li>Сражения сопровождают позиционные звуки. По ним можно услышать, с какой стороны выпустили пар или выстрелил Егерь.</li>
+<li>В лагере можно посмотреть баланс золота, открыть маршрут, выбрать приём и прочитать итоги последней вылазки. Купленный регион выбирает ведущий у портала.</li>
 </ul>
+<figure class="patch-clip"><figcaption>Карта маршрутов на Алтаре обетов.</figcaption><picture><img src="assets/history/preview-10-regions.webp" width="560" height="664" loading="lazy" decoding="async" alt="Депо открыто. У котельной и Центра города указаны цена и условия доступа."></picture></figure>
+</section>
+<section class="patch-entity" id="preview-10-cemetery" data-entity="cemetery" aria-labelledby="preview-10-cemetery-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/grave.png" width="68" height="96" loading="lazy" decoding="async" alt="Дорога на Кладбище охотников"></picture><h4 id="preview-10-cemetery-title">Дорога на Кладбище охотников</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>После первой успешной вылазки из депо отряд возвращается в потемневший лагерь. С началом погони путь ведёт на восток, через лес и аллею.</li>
+<li>Погоня запоминает пройденные этапы. После завершения на кладбище можно вернуться из лагеря.</li>
+</ul>
+</div></section>
+<section class="patch-entity" id="preview-10-beacon" data-entity="beacon" aria-labelledby="preview-10-beacon-title"><header class="patch-entity-header"><picture class="patch-entity-portrait"><img src="assets/history/journal/beacon.png" width="49" height="88" loading="lazy" decoding="async" alt="Ремонт светоча"></picture><h4 id="preview-10-beacon-title">Ремонт светоча</h4></header>
+<div class="patch-entity-body">
+<ul>
+<li>Скорость ремонта в одиночной игре — <strong><span class="patch-delta">50 <span class="patch-delta-arrow">→</span> 30</span> здоровья/с</strong>. Вдвоём, втроём и вчетвером каждый охотник восстанавливает соответственно <strong>40, 30 и 25 здоровья/с</strong>.</li>
+</ul>
+</div></section>
+<section class="patch-topic"><h4>Совместная игра</h4>
+<ul>
+<li>У палатки каждый игрок открывает своё досье. На одном экране помещаются карточки всех четырёх участников.</li>
+<li>На экране LAN видны найденные в локальной сети отряды и занятые места. Полный отряд остаётся в списке. Подключение доступно, когда есть место.</li>
+<li>У каждого компьютера в LAN свой кошелёк. Гости могут выйти на маршрут, открытый хозяином. Шаги, выстрелы и выбросы пара слышны со стороны источника.</li>
+</ul>
+<figure class="patch-clip"><figcaption>Четыре игрока одновременно выбирают охотников.</figcaption><picture><img src="assets/history/preview-10-party.webp" width="1268" height="354" loading="lazy" decoding="async" alt="Четыре досье с номерами игроков и выбранными героями стоят в ряд."></picture></figure>
+</section>
+<section class="patch-topic"><h4>Главное меню</h4>
+<ul>
+<li>При запуске разворачивается сцена с фонарём. В настройках экрана доступны оконный режим, окно без рамки, полный экран и вертикальная синхронизация.</li>
+</ul>
+</section>
 </section>
 </article>
 
