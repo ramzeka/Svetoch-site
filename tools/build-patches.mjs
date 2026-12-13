@@ -146,11 +146,12 @@ function renderBlock(block, patch) {
       return '<div class="patch-entity-clips">\n' + renderBlocks(block.blocks, patch) + '\n</div>';
     case 'media': {
       const anchor = block.id ? ' id="' + id(patch.id + '-' + block.id) + '"' : '';
+      const image = entryPicture(block, '', patch);
       return '<figure class="patch-clip"' + anchor + '><figcaption>' +
         text(block.caption) + (block.file.endsWith('.gif') ?
           ' <a class="patch-motion-link" href="' + asset(block.file) + '">Открыть анимацию</a>' +
           ' <button class="patch-motion-toggle" type="button" hidden>Воспроизвести GIF</button>' : '') +
-        '</figcaption>' + picture(block) + '</figure>';
+        '</figcaption>' + (block.fullSize ? '<a href="' + asset(block.file) + '">' + image + '</a>' : image) + '</figure>';
     }
     case 'link': {
       const anchor = patch.id + '-' + block.target;
