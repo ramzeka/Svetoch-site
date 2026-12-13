@@ -184,6 +184,7 @@ dialog::backdrop { background: #080707ec; }
   .hero-description { margin-top: .68rem; }
   .eyebrow { letter-spacing: .08em; gap: .49rem; }
   .actions { margin-top: 1.3rem; gap: .52rem; }
+  #trailer video::cue { font-size: max(.875rem, 1em); }
   .actions .button { min-height: 2.75rem; padding-inline: .78rem; }
   .fact-list { grid-template-columns: 1fr; }
   .fact-list div { grid-template-columns: 1fr; gap: .03rem; border-left: 0; padding: .72rem 0; }

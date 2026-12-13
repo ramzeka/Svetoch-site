@@ -7,7 +7,7 @@
   <meta name="description" content="Светоч — кооперативный экшен-роглайт с элементами хоррора для 1–4 игроков. Скриншоты, механики, трёхмерная версия 0.3.1 «Ночная линия» для Windows и Linux.">
   <title>Светоч — кооперативный экшен-роглайт</title>
   <link rel="icon" href="assets/beacon-pipe-32.png" type="image/png">
-  <link rel="stylesheet" href="site.css?v=night-line">
+  <link rel="stylesheet" href="site.css?v=trailer-27">
   <script src="site.js?v=trailer" defer></script>
 </head>
 <body>
@@ -36,7 +36,7 @@
           <p class="hero-description">В трамвайном депо за удачу платят здоровьем. Крутите барабаны, отбивайтесь от нечисти и берегите огонь. Выигрыш достанется отряду, если успеете уйти через портал.</p>
           <div class="actions">
             <a class="button button-primary" href="#download">Скачать игру</a>
-            <button class="button button-outline" type="button" id="open-trailer" aria-haspopup="dialog" aria-controls="trailer">▶ Трейлер 2D-версии · 1:10</button>
+            <button class="button button-outline" type="button" id="open-trailer" aria-haspopup="dialog" aria-controls="trailer">▶ Смотреть трейлер · 0:53</button>
           </div>
           <p class="download-note">Windows x64 · ZIP &nbsp; / &nbsp; Linux x64 · tar.gz</p>
         </div>
@@ -45,11 +45,13 @@
 
     <dialog id="trailer" aria-labelledby="trailer-title">
       <div class="lightbox-header">
-        <h3 id="trailer-title">«Светоч» · архивный трейлер 2D-версии</h3>
+        <h3 id="trailer-title">«Светоч» · Трейлер</h3>
         <form method="dialog"><button type="submit" class="button button-outline" autofocus>Закрыть</button></form>
       </div>
-      <video controls playsinline preload="none" width="1280" height="720" aria-labelledby="trailer-title"
-             data-src="assets/svetoch-trailer.mp4" data-poster="assets/trailer-poster.webp"></video>
+      <video controls playsinline preload="none" width="1280" height="536" aria-labelledby="trailer-title"
+             data-src="assets/svetoch-trailer.mp4?v=27" data-poster="assets/trailer-poster.webp?v=27">
+        <track kind="subtitles" srclang="ru" label="Русский" src="assets/svetoch-trailer.ru.vtt">
+      </video>
     </dialog>
 
     <div class="facts">
