@@ -17,7 +17,7 @@
       <a class="wordmark" href="./"><img class="brand-mark" src="assets/beacon-pipe.png" width="32" height="32" alt=""> Светоч</a>
       <nav aria-label="Основное меню">
         <a href="./#game">Об игре</a>
-        <a class="header-build" href="./#download">Сборка для участников</a>
+        <a class="header-build" href="./#download">Скачать игру</a>
       </nav>
     </div>
   </header>
@@ -40,6 +40,7 @@
       <nav class="patch-versions" aria-label="Версии">
         <h2>Версии</h2>
         <ol>
+<li><a href="#release-0-3-1"><span>Ночная линия</span><small>0.3.1</small></a></li>
 <li><a href="#release-0-2-0"><span>Ночная погоня</span><small>0.2.0</small></a></li>
 <li><a href="#preview-10"><span>Котельная, Егерь и центр города</span><small>Preview 10</small></a></li>
 <li><a href="#after-preview-8"><span>Атаки, разлом и дух</span><small>Preview 9</small></a></li>
@@ -56,7 +57,98 @@
       </nav>
 
       <div class="patch-entries">
-        <article class="patch-notes" id="release-0-2-0" aria-labelledby="release-0-2-0-title">
+        <article class="patch-notes" id="release-0-3-1" aria-labelledby="release-0-3-1-title">
+<header class="patch-version"><div class="patch-version-heading"><p class="patch-version-number">0.3.1</p><h2 id="release-0-3-1-title" tabindex="-1">Ночная линия</h2><time datetime="2026-12-13">13 декабря 2026</time></div><nav class="patch-chapter-nav" aria-label="Разделы патча"><a href="#release-0-3-1-gameplay">Геймплей</a> <a href="#release-0-3-1-machine">Автомат</a> <a href="#release-0-3-1-combat">Бой</a> <a href="#release-0-3-1-city">Центр</a> <a href="#release-0-3-1-sound">Настройки</a></nav></header>
+<section class="patch-group patch-gameplay" id="release-0-3-1-gameplay">
+<h3>Геймплей</h3>
+<p>«Ночная линия» вышла для <strong>Windows и Linux</strong>. Здесь собраны изменения с прошлого выпуска на сайте, <strong>0.2.0 «Ночная погоня»</strong>. Участники тестирования 0.2.5 уже знакомы с этими правилами.</p>
+<section class="patch-topic"><h4>От лагеря до депо</h4>
+<ul>
+<li>Город, лагерь, охотники и нечисть перешли в <strong>3D</strong>. Камера по-прежнему смотрит сверху на весь отряд.</li>
+<li><span class="patch-action" data-change="changed">Обновлены</span> движения охотников. Видно, как герой поворачивается к цели, замахивается и возвращается в стойку.</li>
+<li>Вместо шести стартовых сундуков в депо стоит <strong>один автомат</strong> на весь отряд. В котельной по-прежнему можно найти шесть сундуков.</li>
+</ul>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>В палатке выбирают охотников, у Алтаря открывают маршруты. Через ворота отряд уходит вместе.</figcaption><a href="assets/history/night-line/camp.webp"><picture><img src="assets/history/night-line/camp.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Отряд у огня между палаткой, Алтарём обетов и воротами"></picture></a></figure>
+<figure class="patch-clip"><figcaption>Оккультистка ставит печать, пока Дозорный сдерживает натиск справа.</figcaption><a href="assets/history/night-line/depot.webp"><picture><img src="assets/history/night-line/depot.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Четверо охотников сражаются с нечистью между трамваями"></picture></a></figure>
+</div>
+</section>
+</section>
+<section class="patch-group" id="release-0-3-1-machine">
+<h3>Автомат в депо</h3>
+<section class="patch-topic"><h4>Пять попыток на охотника</h4>
+<ul>
+<li>Ищите бирюзовый огонёк справа под верхними рельсами. Нажмите <strong>E</strong> или <strong>A</strong>, чтобы сделать ставку. Автомат работает и во время обороны.</li>
+<li>Первая попытка бесплатна. Следующие стоят <strong>10%, 20%, 50% и 99%</strong> текущего здоровья. При 40 HP вторая попытка стоит 4 HP, а пятая оставит 1 HP.</li>
+<li>На общем экране видны цены для всех, кто стоит рядом. По LAN каждый видит свою цену.</li>
+<li>После ставки можно отойти. Барабаны останавливаются по очереди, лента показывает результат через <strong>2,8 с</strong>.</li>
+</ul>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>У каждого охотника пять попыток. Здесь у Священника ещё есть бесплатная, а у Дозорного на кону 70 HP.</figcaption><a href="assets/history/night-line/machine.webp"><picture><img src="assets/history/night-line/machine.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Над автоматом показаны четыре строки с ценой для каждого игрока"></picture></a></figure>
+<figure class="patch-clip"><figcaption>Лента замедляется. Портрет над ней указывает, кто сделал ставку.</figcaption><a href="assets/history/night-line/reel.webp"><picture><img src="assets/history/night-line/reel.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Над лентой с призами видны портрет Священника и номер первого игрока"></picture></a></figure>
+</div>
+</section>
+<section class="patch-topic"><h4>Что может выпасть</h4>
+<ul>
+<li>У каждого из четырёх исходов одинаковый шанс — <strong>25%</strong>. Бесплатная попытка подчиняется тем же правилам.</li>
+<li><strong>Золото</strong> добавляет 10, 20, 50 или 100 монет к добыче отряда. В кошелёк лагеря они попадут только после эвакуации.</li>
+<li><strong>Аптечка</strong> восстанавливает половину максимального здоровья. Подобрать её может и раненый товарищ.</li>
+<li><strong>Сундук</strong> через секунду падает на место ставки. Удар отнимает половину максимального здоровья и оглушает на <strong>3 с</strong>. После гибели босса сундук приземляется без удара.</li>
+<li><strong>Проклятие</strong> достаётся тому, кто сделал ставку. «Фантомные цепи» на <strong>10 с</strong> лишают возможности двигаться. При «Шизофрении» во время обороны охотника преследует двойник.</li>
+</ul>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>Выпал сундук. Отойдите в сторону, пока он не упал на место ставки.</figcaption><a href="assets/history/night-line/chest.webp"><picture><img src="assets/history/night-line/chest.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="В карточке Священника показан выигранный сундук"></picture></a></figure>
+</div>
+</section>
+</section>
+<section class="patch-group" id="release-0-3-1-combat">
+<h3>Бой и добыча</h3>
+<section class="patch-topic"><h4>Сундуки и мимики</h4>
+<ul>
+<li><strong>Радиус подбора на открытом сундуке</strong> <span class="patch-action" data-change="changed">увеличен</span>, <strong><span class="patch-delta">35 <span class="patch-delta-arrow">→</span> 42</span></strong> единицы. После открытия отпустите кнопку и нажмите её снова.</li>
+<li>Мимик держит охотника в пасти. Удерживайте <strong>E</strong> или <strong>A</strong> две секунды подряд. Союзники могут освободить пленника, нанеся мимику <strong>30 урона</strong>.</li>
+<li>Ловушка показывает у часов, сколько времени вы потеряли. Урон снижается на <strong>20%</strong> на <strong>20 с</strong>. Вне боя отсчёт останавливается.</li>
+</ul>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>На поиск есть две минуты. У светоча можно начать оборону досрочно.</figcaption><a href="assets/history/night-line/boiler.webp"><picture><img src="assets/history/night-line/boiler.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Священник у светоча между двумя топками и шестью сундуками"></picture></a></figure>
+</div>
+</section>
+<section class="patch-topic"><h4>Помощь товарищу</h4>
+<ul>
+<li>Если охотник поднимает павшего одновременно с Чумной сестрой, игра засчитывает спасение тому, кто успел первым.</li>
+<li>На карточке охотника видно, сколько ещё продлится оглушение или паника. Пока действие недоступно, автомат скрывает кнопку ставки.</li>
+</ul>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>В одиночной игре внизу остаётся одна карточка охотника.</figcaption><a href="assets/history/night-line/solo.webp"><picture><img src="assets/history/night-line/solo.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Священник отбивается от призраков и крыс у светоча"></picture></a></figure>
+</div>
+</section>
+</section>
+<section class="patch-group" id="release-0-3-1-city">
+<h3>Центр города</h3>
+<section class="patch-topic"><h4>Рынок и улицы</h4>
+<ul>
+<li>Для каждого босса игра подбирает свободное место между зданиями и резервирует его на время предупреждения.</li>
+<li><strong>Крысиный король</strong> показывает направление рывка. Уходите в сторону с линии атаки.</li>
+<li><strong>Громада</strong> бьёт по сектору перед собой. До удара на земле видна опасная зона.</li>
+<li>Если отряд открыл тайник в конце передышки, добыча остаётся на следующую волну.</li>
+<li>После каждой пятой волны у арки видно, сколько золота можно вынести сейчас и сколько принесут следующие пять волн. Для выхода все охотники на ногах должны вместе удерживать <strong>E</strong> или <strong>A</strong>.</li>
+</ul>
+<div class="patch-entity-clips">
+<figure class="patch-clip"><figcaption>Крысиный король заходит со стороны рынка. Перед рывком он показывает направление атаки.</figcaption><a href="assets/history/night-line/market.webp"><picture><img src="assets/history/night-line/market.webp" width="1920" height="1080" loading="lazy" decoding="async" alt="Крысиный король выходит к отряду на рыночной площади"></picture></a></figure>
+</div>
+</section>
+</section>
+<section class="patch-group" id="release-0-3-1-sound">
+<h3>Звук и настройки</h3>
+<ul>
+<li>У лагеря, депо, котельной и Центра появились свои музыкальные темы. Во время опасных атак музыка уступает место предупреждениям.</li>
+<li>Во вступлении камера пролетает над городом и через лес к фонарю. В настройках можно смягчить испуги, вспышки и движение.</li>
+<li>На вкладке «Прогресс» указано, что сохраняется после вылазки. Сброс требует отдельного подтверждения.</li>
+</ul>
+</section>
+</article>
+
+<article class="patch-notes" id="release-0-2-0" aria-labelledby="release-0-2-0-title">
 <header class="patch-version"><div class="patch-version-heading"><p class="patch-version-number">0.2.0</p><h2 id="release-0-2-0-title" tabindex="-1">Ночная погоня</h2><time datetime="2026-12-07">7 декабря 2026</time></div><nav class="patch-chapter-nav" aria-label="Разделы патча"><a href="#release-0-2-0-gameplay">Погоня</a> <a href="#release-0-2-0-combat">Бой и награды</a> <a href="#release-0-2-0-sprites">Охотники</a> <a href="#release-0-2-0-party">Кооператив</a></nav></header>
 <section class="patch-group patch-gameplay" id="release-0-2-0-gameplay">
 <h3>Погоня и ночное освещение</h3>
@@ -1901,7 +1993,7 @@
   <footer class="footer">
     <div class="shell footer-inner">
       <a class="wordmark" href="./"><img class="brand-mark" src="assets/beacon-pipe.png" width="32" height="32" alt=""> Светоч</a>
-      <a class="text-link" href="./#download">Сборка для участников</a>
+      <a class="text-link" href="./#download">Скачать игру</a>
     </div>
   </footer>
 </body>
